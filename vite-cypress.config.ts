@@ -1,6 +1,7 @@
 // vite.config.ts
 import { defineConfig } from 'vite';
 import analog from '@analogjs/platform';
+import angular from '@analogjs/vite-plugin-angular';
 import istanbul from 'vite-plugin-istanbul';
 
 console.log('--- DEBUG ---');
@@ -12,6 +13,7 @@ export default defineConfig(() => {
 
   return {
     plugins: [
+      angular({ liveReload: false }),
       analog({
         ssr: false, // Force SPA mode (Client-only)
         static: false, // Ensure it does not try to pre-render static pages
