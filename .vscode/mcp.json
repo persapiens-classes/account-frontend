@@ -1,12 +1,3 @@
 {
-  "servers": {
-    "angular": {
-      "command": "pnpm",
-      "args": ["dlx", "@angular/cli", "mcp"]
-    },
-    "optimus-ui": {
-      "command": "pnpm",
-      "args": ["dlx", "@openng/optimus-ui-mcp"]
-    }
-  }
+  "servers": {}
 }
