@@ -6,10 +6,10 @@ import { CategoryType } from './category/category';
 import { AccountType } from './account/account';
 import { EntryType } from './entry/entry';
 
-export interface RouteTarget {
+interface RouteTarget {
   component: Type<unknown>;
 }
-export interface RouteConfig {
+interface RouteConfig {
   path: string;
   title: string;
   titleColor: TitleColor;

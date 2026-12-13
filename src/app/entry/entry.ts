@@ -49,7 +49,7 @@ export enum EntryType {
   TRANSFER = 'Transfer',
 }
 
-export interface EntryForm {
+interface EntryForm {
   id: number;
   inOwner: Owner;
   outOwner: Owner;
