@@ -30,7 +30,7 @@
   "postCreateCommand": "bash .devcontainer/post-create.sh",
 
   // Prepare static Xauthority before container creation/startup (runs on host)
-  "initializeCommand": "cp $XAUTHORITY ${localEnv:HOME}/.xauth_devcontainer",
+  "initializeCommand": "bash .devcontainer/initialize.sh",
 
   // run args to allow GUI apps (Cypress/Chromium) to run inside the container
   "runArgs": [
