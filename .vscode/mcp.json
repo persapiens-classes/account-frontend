@@ -1,12 +1,12 @@
 {
   "servers": {
     "angular": {
-      "command": "npx",
-      "args": ["-y", "@angular/cli", "mcp"]
+      "command": "pnpm",
+      "args": ["dlx", "@angular/cli", "mcp"]
     },
-    "primeng": {
-      "command": "npx",
-      "args": ["-y", "@primeng/mcp"]
+    "optimus-ui": {
+      "command": "pnpm",
+      "args": ["dlx", "@openng/optimus-ui-mcp"]
     }
   }
 }

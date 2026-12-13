@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "angular": {
+      "type": "stdio",
+      "command": "pnpm",
+      "args": ["dlx", "@angular/cli", "mcp"],
+      "tools": ["*"]
+    },
+    "optimus-ui": {
+      "type": "stdio",
+      "command": "pnpm",
+      "args": ["dlx", "@openng/optimus-ui-mcp"],
+      "tools": ["*"]
+    }
+  }
+}

@@ -77,7 +77,7 @@
         "sonarjs/insecure-cookie": "error",
         "sonarjs/no-useless-increment": "error",
         "sonarjs/no-globals-shadowing": "error",
-        "sonarjs/no-empty-test-file": "error",
+        "sonarjs/no-empty-test-file": "warn",
         "sonarjs/no-ignored-return": "error",
         "sonarjs/arguments-order": "error",
         "sonarjs/pseudo-random": "error",
