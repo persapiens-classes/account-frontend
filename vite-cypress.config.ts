@@ -2,6 +2,7 @@
 import { defineConfig } from 'vite';
 import analog from '@analogjs/platform';
 import angular from '@analogjs/vite-plugin-angular';
+import nitro from '@analogjs/vite-plugin-nitro';
 import istanbul from 'vite-plugin-istanbul';
 
 console.log('--- DEBUG ---');
@@ -18,6 +19,7 @@ export default defineConfig(() => {
         ssr: false, // Force SPA mode (Client-only)
         static: false, // Ensure it does not try to pre-render static pages
       }),
+      nitro(),
       isCoverage
         ? istanbul({
             include: 'src/*',

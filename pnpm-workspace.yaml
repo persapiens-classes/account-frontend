@@ -77,3 +77,9 @@ minimumReleaseAgeExclude:
   - jsdom@31.0.0
   - oxlint-tsgolint@7.0.2006 || 7.0.2007
   - rimraf@6.1.5
+
+permissions:
+  '@analogjs/platform':
+    skills: true
+  fallow:
+    skills: false
