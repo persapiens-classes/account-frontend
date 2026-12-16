@@ -3,6 +3,7 @@
   "ignoreDependencies": [
     "@cypress/schematic",
     "@openng/optimus-ui-tailwindcss",
+    "@openng/optimus-ui-mcp",
     "@tailwindcss/postcss",
     "angular-cli-ghpages",
     "baseline-browser-mapping",
